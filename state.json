@@ -2,7 +2,7 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:54Z",
+      "last_run": "2026-11-30T19:58:07Z",
       "seen": {
         "01a1b69ccba57b3b8513a4f0c7f6b97a": {
           "date": "Fr., 04.12.26, 19:00 - 22:30",
@@ -14,7 +14,7 @@
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:47Z",
+      "last_run": "2026-11-30T19:58:00Z",
       "seen": {
         "01a03443df157864803837f6612263bb": {
           "date": "Mi., 02.12.26, 19:00 - 22:30",
@@ -32,7 +32,7 @@
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:32Z",
+      "last_run": "2026-11-30T19:57:52Z",
       "seen": {
         "01a0ed5d113a7f6aa39e7f9dcbc0162d": {
           "date": "Do., 03.12.26, 18:30 - 22:30",
@@ -50,7 +50,7 @@
     },
     "magic": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:05Z",
+      "last_run": "2026-11-30T19:57:23Z",
       "seen": {
         "019ff4df44b17039bb369c39d5a0d8fc": {
           "date": "Fr., 04.12.26, 18:00 - 22:00",
@@ -60,7 +60,7 @@
         },
         "01a0343ebee873ab83ecec34c4ba88d6": {
           "date": "Mi., 02.12.26, 19:00 - 22:30",
-          "digest": "110214f034b1c5a5",
+          "digest": "d89bf90c520b4c76",
           "message_id": "1575206512224116818",
           "title": "MTG Modern Weekly"
         },
@@ -68,6 +68,12 @@
           "date": "Mo., 30.11.26, 19:00 - 22:30",
           "digest": "17585c310b77e67c",
           "message_id": "1574499467388911729",
+          "title": "MTG Standard Weekly"
+        },
+        "01a03445c3727ade957fff3600e059ce": {
+          "date": "Mo., 07.12.26, 19:00 - 22:30",
+          "digest": "01df9594b31dd8cb",
+          "message_id": "1577050912281853963",
           "title": "MTG Standard Weekly"
         },
         "01a135f99d7173768758374bb24db672": {
@@ -80,7 +86,7 @@
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:41Z",
+      "last_run": "2026-11-30T19:57:56Z",
       "seen": {
         "019e973789d470f39b666faa3991ef54": {
           "date": "Mi., 02.12.26, 19:00 - 22:00",
@@ -110,7 +116,7 @@
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:11Z",
+      "last_run": "2026-11-30T19:57:32Z",
       "seen": {
         "01a034400a5d7de0b2edac86736a3b2c": {
           "date": "Mo., 30.11.26, 18:30 - 22:30",
@@ -118,23 +124,23 @@
           "message_id": "1574499520887259140",
           "title": "Pokémon Weekly Standard"
         },
+        "01a034400a5e79d5b338669662312837": {
+          "date": "Mo., 07.12.26, 18:30 - 22:30",
+          "digest": "09022307d848c707",
+          "message_id": "1577050957101928481",
+          "title": "Pokémon Weekly Standard"
+        },
         "01a03441f92c7af2b0aa063c28c972a2": {
           "date": "Mi., 02.12.26, 19:00 - 22:00",
           "digest": "4f41344cb463f39f",
           "message_id": "1575206568276918310",
           "title": "Pokémon Weekly Standard"
-        },
-        "01a20d73b573718cb8b6d15cef0c21a8": {
-          "date": "Sa., 28.11.26, 11:00 - 18:00",
-          "digest": "c98a19fcd44ed1db",
-          "message_id": "1574856781509959693",
-          "title": "Pokemon Trade Day"
         }
       }
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:51Z",
+      "last_run": "2026-11-30T19:58:05Z",
       "seen": {
         "01a0344c06e67b20af3e48c013877907": {
           "date": "Do., 03.12.26, 18:30 - 22:00",
@@ -152,7 +158,7 @@
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:19Z",
+      "last_run": "2026-11-30T19:57:41Z",
       "seen": {
         "01a03450f08f7971a366664b1fbc52b1": {
           "date": "Do., 03.12.26, 19:00 - 22:30",
@@ -165,29 +171,17 @@
           "digest": "d21da82782fd0e06",
           "message_id": "1576628876279292160",
           "title": "SWU Draft"
-        },
-        "01a134356d0e7ea78aa3b2a4a813cc30": {
-          "date": "Sa., 28.11.26, 11:00 - So., 29.11.26, 18:00",
-          "digest": "65a88d30d57d38e2",
-          "message_id": "1573716084819763292",
-          "title": "TwoMoons SWU Championship 2026"
-        },
-        "TwoMoons SWU Championship 2026|Sa., 28.11.26, 11:00 - 29.11.26, 18:00": {
-          "date": "Sa., 28.11.26, 11:00 - 29.11.26, 18:00",
-          "digest": "0f1b7164db17b884",
-          "message_id": "1573716100368048149",
-          "title": "TwoMoons SWU Championship 2026"
         }
       }
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:56Z",
+      "last_run": "2026-11-30T19:58:09Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2026-11-29T16:00:28Z",
+      "last_run": "2026-11-30T19:57:48Z",
       "seen": {
         "01a034341527759eb29ee1a92819e773": {
           "date": "So., 06.12.26, 12:00 - 18:00",
@@ -200,12 +194,6 @@
           "digest": "9b6f589ee505de50",
           "message_id": "1575564940687704125",
           "title": "Yu-Gi-Oh Advanced Weekly"
-        },
-        "01a03438b81779f2aaa718cf6535c962": {
-          "date": "So., 29.11.26, 12:00 - 18:00",
-          "digest": "ac85fea508e8a238",
-          "message_id": "1574077850804289778",
-          "title": "Yu-Gi-Oh Advanced Sunday Cup"
         },
         "01a05c6450357d08bdf1c539d8e721e5": {
           "date": "Mi., 02.12.26, 18:30 - 22:30",
