@@ -2,11 +2,11 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:19Z",
+      "last_run": "2026-12-08T19:19:35Z",
       "seen": {
         "01a1b69ccba67044bc7cca15c4e8df88": {
           "date": "Fr., 11.12.26, 19:00 - 22:30",
-          "digest": "0a8e9a81d106ad5f",
+          "digest": "ae851c6644f8682c",
           "message_id": "1578436019529711688",
           "title": "Cyberpunk TCG Brawl Weekly"
         }
@@ -14,17 +14,17 @@
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:13Z",
+      "last_run": "2026-12-08T19:19:23Z",
       "seen": {
         "01a03443df157864803837fd484c56c9": {
           "date": "Mi., 09.12.26, 19:00 - 22:30",
-          "digest": "5c093c79149004e8",
+          "digest": "1ebe7611d656ab4f",
           "message_id": "1577968295834030180",
           "title": "Flesh and Blood Weekly"
         },
         "01a03444cf2e7c028c80a9dc83e15fb6": {
           "date": "Fr., 11.12.26, 19:00 - 22:00",
-          "digest": "e212cdf43235f6e6",
+          "digest": "68489cc5eabef402",
           "message_id": "1578435971299418164",
           "title": "Flesh and Blood Weekly"
         }
@@ -32,7 +32,7 @@
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:06Z",
+      "last_run": "2026-12-08T19:19:10Z",
       "seen": {
         "01a0ed5d113b7949b34c356611152488": {
           "date": "Do., 10.12.26, 18:30 - 22:30",
@@ -50,7 +50,7 @@
     },
     "magic": {
       "initialized": true,
-      "last_run": "2026-12-07T20:30:31Z",
+      "last_run": "2026-12-08T19:18:40Z",
       "seen": {
         "019ff4df44b17039bb369c40f6840908": {
           "date": "Fr., 11.12.26, 18:00 - 22:00",
@@ -60,7 +60,7 @@
         },
         "01a0343ebee873ab83ecec3b1164b41f": {
           "date": "Mi., 09.12.26, 19:00 - 22:30",
-          "digest": "735f64eb4637c772",
+          "digest": "fb941cc1a33a4660",
           "message_id": "1577967996587085877",
           "title": "MTG Modern Weekly"
         },
@@ -72,7 +72,7 @@
         },
         "01a03445c3727ade957fff3d465e6aed": {
           "date": "Mo., 14.12.26, 19:00 - 22:30",
-          "digest": "59d641ae56a111bb",
+          "digest": "2d828da889ff16f9",
           "message_id": "1579595929496068138",
           "title": "MTG Standard Weekly"
         },
@@ -86,7 +86,7 @@
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:09Z",
+      "last_run": "2026-12-08T19:19:15Z",
       "seen": {
         "019e973789d5722094159f3d9a01af20": {
           "date": "Mi., 09.12.26, 19:00 - 22:00",
@@ -100,6 +100,12 @@
           "message_id": "1577968246777323665",
           "title": "One Piece TCG Constructed Weekly"
         },
+        "01a03449f59272e6a5852acfac97b452": {
+          "date": "Di., 15.12.26, 18:45 - 22:30",
+          "digest": "5d95e215ac387225",
+          "message_id": "1579940428277481594",
+          "title": "One Piece TCG Constructed Weekly"
+        },
         "01a17e0dc19d7e18aac836d2fcd2a8e5": {
           "date": "Sa., 12.12.26, 11:00 - 17:00",
           "digest": "f656ae754eb6be34",
@@ -110,7 +116,7 @@
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2026-12-07T20:30:46Z",
+      "last_run": "2026-12-08T19:18:53Z",
       "seen": {
         "01a034400a5e79d5b338669662312837": {
           "date": "Mo., 07.12.26, 18:30 - 22:30",
@@ -120,19 +126,19 @@
         },
         "01a034400a5e79d5b338669dd98d5596": {
           "date": "Mo., 14.12.26, 18:30 - 22:30",
-          "digest": "0ee2a3b92b8e9778",
+          "digest": "d20d791eef047f6a",
           "message_id": "1579596045749329961",
           "title": "Pokémon Weekly Standard"
         },
         "01a03441f92d760a9dca279546a309f5": {
           "date": "Mi., 09.12.26, 19:00 - 22:00",
-          "digest": "a7932a180c14c5f8",
+          "digest": "1ca99860aeff39aa",
           "message_id": "1577968050081108101",
           "title": "Pokémon Weekly Standard"
         },
         "01a20d609d3877538ecc0207eb1b3f43": {
           "date": "Mo., 14.12.26, 18:30 - 22:30",
-          "digest": "438c5e189e11ad8e",
+          "digest": "b3b02269761140a8",
           "message_id": "1579596019916734517",
           "title": "Pokemon League Challenge"
         }
@@ -140,7 +146,7 @@
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:17Z",
+      "last_run": "2026-12-08T19:19:31Z",
       "seen": {
         "01a0344c06e77fd185284666212f62b1": {
           "date": "Do., 10.12.26, 18:30 - 22:00",
@@ -153,12 +159,18 @@
           "digest": "0887032eca0f462d",
           "message_id": "1577968324476670036",
           "title": "Riftbound Constructed Weekly"
+        },
+        "01a0344cecd57689add3c53a04597fcc": {
+          "date": "Di., 15.12.26, 18:30 - 22:30",
+          "digest": "580f02a2f79a9b4e",
+          "message_id": "1579940497726771222",
+          "title": "Riftbound Constructed Weekly"
         }
       }
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2026-12-07T20:30:54Z",
+      "last_run": "2026-12-08T19:18:56Z",
       "seen": {
         "01a03450f090727bac77f076ecaea06a": {
           "date": "Do., 10.12.26, 19:00 - 22:30",
@@ -176,22 +188,22 @@
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:20Z",
+      "last_run": "2026-12-08T19:19:37Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2026-12-07T20:31:01Z",
+      "last_run": "2026-12-08T19:19:06Z",
       "seen": {
         "01a0343415287feb849837cef2b5feab": {
           "date": "So., 13.12.26, 12:00 - 18:00",
-          "digest": "8e55933fc563dbb6",
+          "digest": "94119428da932aab",
           "message_id": "1579167769453273329",
           "title": "Yu-Gi-Oh Advanced Weekly"
         },
         "01a03436a2027ea3855ef35946f8c992": {
           "date": "Do., 10.12.26, 19:00 - 22:30",
-          "digest": "7e8bc46631d15fd5",
+          "digest": "588f13dfd5e94f87",
           "message_id": "1577968184668192769",
           "title": "Yu-Gi-Oh Advanced Weekly"
         },
