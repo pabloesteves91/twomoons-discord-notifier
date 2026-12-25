@@ -2,19 +2,20 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2026-12-24T14:40:27Z",
-      "seen": {}
+      "last_run": "2026-12-25T14:32:54Z",
+      "seen": {
+        "01a27ac0a3f07c73bbc44419ebe809a5": {
+          "date": "Fr., 01.01.27, 19:00 - 22:30",
+          "digest": "598887202ae9b362",
+          "message_id": "1586028964592226399",
+          "title": "Cyberpunk TCG Brawl Weekly"
+        }
+      }
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:48Z",
+      "last_run": "2026-12-25T14:32:01Z",
       "seen": {
-        "01a03443df1677b1b2807528837de1d3": {
-          "date": "Mi., 23.12.26, 19:00 - 22:30",
-          "digest": "b52fa0cf3bbf7344",
-          "message_id": "1582816683268251697",
-          "title": "Flesh & Blood Weekly"
-        },
         "01a03443df1677b1b280752ffcdb0a0a": {
           "date": "Mi., 30.12.26, 19:00 - 22:30",
           "digest": "da7c9d98eeffdb7e",
@@ -25,7 +26,7 @@
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:41Z",
+      "last_run": "2026-12-25T14:31:52Z",
       "seen": {
         "01a0ed5d113d77359a5a6f65e9a8f1fc": {
           "date": "Do., 31.12.26, 18:30 - 22:30",
@@ -37,19 +38,13 @@
     },
     "magic": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:03Z",
+      "last_run": "2026-12-25T14:31:23Z",
       "seen": {
         "019ff4df44b17039bb369c4ef05c6da0": {
           "date": "Fr., 25.12.26, 18:00 - 22:00",
           "digest": "297cf17b8a46f0fb",
           "message_id": "1583478706687705309",
           "title": "TwoMoons Commander Night - WEINFELDEN"
-        },
-        "01a0343ebee97bfbba3be4ab6b44d06c": {
-          "date": "Mi., 23.12.26, 19:00 - 22:30",
-          "digest": "464c2f4087a4d1f0",
-          "message_id": "1582816347451166891",
-          "title": "MTG Modern Weekly"
         },
         "01a0343ebeea705690b418c019fceac6": {
           "date": "Mi., 30.12.26, 19:00 - 22:30",
@@ -69,11 +64,17 @@
           "message_id": "1583478719714955396",
           "title": "MTG Star Trek Draft FNM"
         },
-        "01a284eff7eb71e387fb326fa5e1acef": {
-          "date": "Mi., 23.12.26, 16:00 - 22:30",
-          "digest": "48cff4a6b768634f",
-          "message_id": "1583478688442351639",
-          "title": "Commander Night - STETTBACH"
+        "01a135f99d787cd7a66a088eba4e641a": {
+          "date": "Fr., 01.01.27, 18:30 - 22:30",
+          "digest": "83684afe593f7369",
+          "message_id": "1586028544784466052",
+          "title": "MTG Star Trek Draft FNM"
+        },
+        "01a284c7996b770e856c296286cfc558": {
+          "date": "Fr., 01.01.27, 19:00 - 22:30",
+          "digest": "06e66636803def0c",
+          "message_id": "1586028560282554461",
+          "title": "TwoMoons Throwback Draft"
         },
         "01a284eff7ef7df2bcb595f522481a15": {
           "date": "Mi., 30.12.26, 16:00 - 22:30",
@@ -85,14 +86,8 @@
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:44Z",
+      "last_run": "2026-12-25T14:31:55Z",
       "seen": {
-        "019e973789d678fdb7f5713eb34ddb57": {
-          "date": "Mi., 23.12.26, 19:00 - 22:00",
-          "digest": "2e6cdb02d74ce345",
-          "message_id": "1582816656638611557",
-          "title": "One Piece Weekly TCG Constructed - Weinfelden"
-        },
         "019e973789d7705ab04b48643565d8e5": {
           "date": "Mi., 30.12.26, 19:00 - 22:00",
           "digest": "a9b4e5ae92bdfdea",
@@ -109,18 +104,12 @@
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:07Z",
+      "last_run": "2026-12-25T14:31:28Z",
       "seen": {
         "01a034400a5f74e2aa19cda596b8cdac": {
           "date": "Mo., 28.12.26, 18:30 - 22:30",
           "digest": "d3b30effa5ed2755",
           "message_id": "1584611043043451015",
-          "title": "Pokémon Standard Weekly"
-        },
-        "01a03441f92d760a9dca27a3a5f7bcf3": {
-          "date": "Mi., 23.12.26, 19:00 - 22:00",
-          "digest": "18db4fbc6ac403a9",
-          "message_id": "1582816431509082275",
           "title": "Pokémon Standard Weekly"
         },
         "01a03441f92e7545a19aff796fe804df": {
@@ -133,7 +122,7 @@
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:52Z",
+      "last_run": "2026-12-25T14:32:03Z",
       "seen": {
         "01a0344cecd678f090791901c38cebb3": {
           "date": "Di., 29.12.26, 18:30 - 22:30",
@@ -145,7 +134,7 @@
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:17Z",
+      "last_run": "2026-12-25T14:31:35Z",
       "seen": {
         "01a03450f0917755bb24bca54600240e": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
@@ -163,12 +152,12 @@
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2026-12-24T14:40:29Z",
+      "last_run": "2026-12-25T14:32:55Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2026-12-24T14:39:34Z",
+      "last_run": "2026-12-25T14:31:48Z",
       "seen": {
         "01a03436a2047b0d99871bbb326a0165": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
@@ -181,12 +170,6 @@
           "digest": "bd65d0bca31cf279",
           "message_id": "1584194416091078819",
           "title": "Yu-Gi-Oh Advanced Sunday Cup"
-        },
-        "01a05c64503770c79e14281ad1057be4": {
-          "date": "Mi., 23.12.26, 18:30 - 22:30",
-          "digest": "107850a59593a7ba",
-          "message_id": "1582816576481136776",
-          "title": "Yu-Gi-Oh! Genesys Weekly"
         },
         "01a05c64503770c79e1428217af0e432": {
           "date": "Mi., 30.12.26, 18:30 - 22:30",
