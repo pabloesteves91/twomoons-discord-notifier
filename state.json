@@ -2,7 +2,7 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2026-12-25T14:32:54Z",
+      "last_run": "2026-12-26T13:59:27Z",
       "seen": {
         "01a27ac0a3f07c73bbc44419ebe809a5": {
           "date": "Fr., 01.01.27, 19:00 - 22:30",
@@ -14,31 +14,43 @@
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2026-12-25T14:32:01Z",
+      "last_run": "2026-12-26T13:58:29Z",
       "seen": {
         "01a03443df1677b1b280752ffcdb0a0a": {
           "date": "Mi., 30.12.26, 19:00 - 22:30",
           "digest": "da7c9d98eeffdb7e",
           "message_id": "1585306083675611209",
           "title": "Flesh & Blood Weekly"
+        },
+        "01a279a166797c4dabc26fa083797d41": {
+          "date": "Sa., 02.01.27, 11:00 - 12:00",
+          "digest": "5c275c51558b855c",
+          "message_id": "1586382688288251995",
+          "title": "Flesh and Blood Road to Nationals 2027"
         }
       }
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2026-12-25T14:31:52Z",
+      "last_run": "2026-12-26T13:58:18Z",
       "seen": {
         "01a0ed5d113d77359a5a6f65e9a8f1fc": {
           "date": "Do., 31.12.26, 18:30 - 22:30",
           "digest": "d99ef4780654e9ee",
           "message_id": "1585668282025910480",
           "title": "Lorcana Core Weekly"
+        },
+        "01a12ab7ad0677e69f5a7614ee11b7b3": {
+          "date": "Sa., 02.01.27, 11:00 - 18:00",
+          "digest": "09c13fc536288425",
+          "message_id": "1586382645044969473",
+          "title": "Lorcana Hyperia City Set Championship"
         }
       }
     },
     "magic": {
       "initialized": true,
-      "last_run": "2026-12-25T14:31:23Z",
+      "last_run": "2026-12-26T13:57:47Z",
       "seen": {
         "019ff4df44b17039bb369c4ef05c6da0": {
           "date": "Fr., 25.12.26, 18:00 - 22:00",
@@ -86,7 +98,7 @@
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2026-12-25T14:31:55Z",
+      "last_run": "2026-12-26T13:58:20Z",
       "seen": {
         "019e973789d7705ab04b48643565d8e5": {
           "date": "Mi., 30.12.26, 19:00 - 22:00",
@@ -104,7 +116,7 @@
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2026-12-25T14:31:28Z",
+      "last_run": "2026-12-26T13:57:52Z",
       "seen": {
         "01a034400a5f74e2aa19cda596b8cdac": {
           "date": "Mo., 28.12.26, 18:30 - 22:30",
@@ -122,7 +134,7 @@
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2026-12-25T14:32:03Z",
+      "last_run": "2026-12-26T13:58:30Z",
       "seen": {
         "01a0344cecd678f090791901c38cebb3": {
           "date": "Di., 29.12.26, 18:30 - 22:30",
@@ -134,7 +146,7 @@
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2026-12-25T14:31:35Z",
+      "last_run": "2026-12-26T13:57:58Z",
       "seen": {
         "01a03450f0917755bb24bca54600240e": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
@@ -152,12 +164,12 @@
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2026-12-25T14:32:55Z",
+      "last_run": "2026-12-26T13:59:28Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2026-12-25T14:31:48Z",
+      "last_run": "2026-12-26T13:58:09Z",
       "seen": {
         "01a03436a2047b0d99871bbb326a0165": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
