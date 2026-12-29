@@ -2,7 +2,7 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2026-12-28T17:31:41Z",
+      "last_run": "2026-12-29T15:39:48Z",
       "seen": {
         "01a27ac0a3f07c73bbc44419ebe809a5": {
           "date": "Fr., 01.01.27, 19:00 - 22:30",
@@ -14,7 +14,7 @@
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:35Z",
+      "last_run": "2026-12-29T15:38:07Z",
       "seen": {
         "01a03443df1677b1b280752ffcdb0a0a": {
           "date": "Mi., 30.12.26, 19:00 - 22:30",
@@ -32,7 +32,7 @@
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:25Z",
+      "last_run": "2026-12-29T15:37:54Z",
       "seen": {
         "01a0ed5d113d77359a5a6f65e9a8f1fc": {
           "date": "Do., 31.12.26, 18:30 - 22:30",
@@ -50,7 +50,7 @@
     },
     "magic": {
       "initialized": true,
-      "last_run": "2026-12-28T17:29:51Z",
+      "last_run": "2026-12-29T15:37:27Z",
       "seen": {
         "01a0343ebeea705690b418c019fceac6": {
           "date": "Mi., 30.12.26, 19:00 - 22:30",
@@ -78,7 +78,7 @@
         },
         "01a284c7996b770e856c296286cfc558": {
           "date": "Fr., 01.01.27, 19:00 - 22:30",
-          "digest": "06e66636803def0c",
+          "digest": "de635c1ae8b2780d",
           "message_id": "1586028560282554461",
           "title": "TwoMoons Throwback Draft"
         },
@@ -92,7 +92,7 @@
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:26Z",
+      "last_run": "2026-12-29T15:37:59Z",
       "seen": {
         "019e973789d7705ab04b48643565d8e5": {
           "date": "Mi., 30.12.26, 19:00 - 22:00",
@@ -105,12 +105,18 @@
           "digest": "0634f5607bd75be3",
           "message_id": "1584945696925294594",
           "title": "One Piece TCG Constructed Weekly"
+        },
+        "01a27ad2f1557b3d8c018cda821c6144": {
+          "date": "Di., 05.01.27, 18:45 - 22:30",
+          "digest": "379120363d53a4d0",
+          "message_id": "1587494890256736257",
+          "title": "One Piece TCG Constructed Weekly"
         }
       }
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:01Z",
+      "last_run": "2026-12-29T15:37:31Z",
       "seen": {
         "01a034400a5f74e2aa19cda596b8cdac": {
           "date": "Mo., 28.12.26, 18:30 - 22:30",
@@ -134,19 +140,25 @@
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:37Z",
+      "last_run": "2026-12-29T15:38:12Z",
       "seen": {
         "01a0344cecd678f090791901c38cebb3": {
           "date": "Di., 29.12.26, 18:30 - 22:30",
           "digest": "fd3ee5f3b153f615",
           "message_id": "1584945745100939426",
           "title": "Riftbound Constructed Weekly"
+        },
+        "01a27ae9964070babf8511bdc3eba8c1": {
+          "date": "Di., 05.01.27, 18:30 - 22:30",
+          "digest": "3954b1f76c69cbca",
+          "message_id": "1587494948931108927",
+          "title": "Riftbound Constructed Weekly"
         }
       }
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:07Z",
+      "last_run": "2026-12-29T15:37:35Z",
       "seen": {
         "01a03450f0917755bb24bca54600240e": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
@@ -158,12 +170,12 @@
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2026-12-28T17:31:42Z",
+      "last_run": "2026-12-29T15:39:50Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2026-12-28T17:30:18Z",
+      "last_run": "2026-12-29T15:37:47Z",
       "seen": {
         "01a03436a2047b0d99871bbb326a0165": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
@@ -181,6 +193,12 @@
           "date": "Di., 29.12.26, 19:00 - 22:00",
           "digest": "7acb2e6c15d0c3f0",
           "message_id": "1584945658253807638",
+          "title": "Yu-Gi-Oh! Advanced Weekly - WEINFELDEN"
+        },
+        "01a2790e816d7027822b7aa6070c363d": {
+          "date": "Di., 05.01.27, 19:00 - 22:00",
+          "digest": "c6039daaff28a925",
+          "message_id": "1587494843972714679",
           "title": "Yu-Gi-Oh! Advanced Weekly - WEINFELDEN"
         },
         "01a27aeca1707e27865e8642ef2bc749": {
