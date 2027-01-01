@@ -2,29 +2,29 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2026-12-31T15:05:26Z",
+      "last_run": "2027-01-01T15:37:49Z",
       "seen": {
         "01a27ac0a3f07c73bbc44419ebe809a5": {
           "date": "Fr., 01.01.27, 19:00 - 22:30",
           "digest": "598887202ae9b362",
           "message_id": "1586028964592226399",
           "title": "Cyberpunk TCG Brawl Weekly"
+        },
+        "01a27ac0a3f378fab5360af37a5ee676": {
+          "date": "Fr., 08.01.27, 19:00 - 22:30",
+          "digest": "479e6543460c496e",
+          "message_id": "1588582016692002912",
+          "title": "Cyberpunk TCG Brawl Weekly"
         }
       }
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2026-12-31T15:04:31Z",
+      "last_run": "2027-01-01T15:37:05Z",
       "seen": {
-        "01a03443df1677b1b280752ffcdb0a0a": {
-          "date": "Mi., 30.12.26, 19:00 - 22:30",
-          "digest": "da7c9d98eeffdb7e",
-          "message_id": "1585306083675611209",
-          "title": "Flesh & Blood Weekly"
-        },
         "01a279a166797c4dabc26fa083797d41": {
           "date": "Sa., 02.01.27, 11:00 - 12:00",
-          "digest": "e6bbaab276a175a7",
+          "digest": "dc87fcaf7afec669",
           "message_id": "1586382688288251995",
           "title": "Flesh and Blood Road to Nationals 2027"
         },
@@ -33,12 +33,18 @@
           "digest": "092bee2e85a655af",
           "message_id": "1587846252098224199",
           "title": "Flesh & Blood Weekly"
+        },
+        "01a27ac3ca93765dbce4fab1d0088e1e": {
+          "date": "Fr., 08.01.27, 19:00 - 22:00",
+          "digest": "6f73ead253d5a44f",
+          "message_id": "1588581808247939319",
+          "title": "Flesh & Blood Weekly"
         }
       }
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2026-12-31T15:04:18Z",
+      "last_run": "2027-01-01T15:36:44Z",
       "seen": {
         "01a0ed5d113d77359a5a6f65e9a8f1fc": {
           "date": "Do., 31.12.26, 18:30 - 22:30",
@@ -48,7 +54,7 @@
         },
         "01a12ab7ad0677e69f5a7614ee11b7b3": {
           "date": "Sa., 02.01.27, 11:00 - 18:00",
-          "digest": "09c13fc536288425",
+          "digest": "9ae7def909f17460",
           "message_id": "1586382645044969473",
           "title": "Lorcana Hyperia City Set Championship"
         },
@@ -68,19 +74,25 @@
     },
     "magic": {
       "initialized": true,
-      "last_run": "2026-12-31T15:03:42Z",
+      "last_run": "2027-01-01T15:35:56Z",
       "seen": {
-        "01a0343ebeea705690b418c019fceac6": {
-          "date": "Mi., 30.12.26, 19:00 - 22:30",
-          "digest": "b7ef88705893117a",
-          "message_id": "1585305894017700044",
-          "title": "MTG Modern Weekly"
-        },
         "01a135f99d787cd7a66a088eba4e641a": {
           "date": "Fr., 01.01.27, 18:30 - 22:30",
           "digest": "83684afe593f7369",
           "message_id": "1586028544784466052",
           "title": "MTG Star Trek Draft FNM"
+        },
+        "01a135f99d787cd7a66a0895f83f2cd6": {
+          "date": "Fr., 08.01.27, 18:30 - 22:30",
+          "digest": "4a055f42a2644e6c",
+          "message_id": "1588581505616052345",
+          "title": "MTG Star Trek Draft FNM"
+        },
+        "01a2605d80da7a1f99f5c6a86cfa4d46": {
+          "date": "Fr., 08.01.27, 19:00 - 22:30",
+          "digest": "ec0298db17e1f5ce",
+          "message_id": "1588581518195032216",
+          "title": "MTG Pioneer Bi-Weekly"
         },
         "01a27acd97337bb995dab5d2479e292f": {
           "date": "Mi., 06.01.27, 19:00 - 22:30",
@@ -96,34 +108,28 @@
         },
         "01a284c7996b770e856c296286cfc558": {
           "date": "Fr., 01.01.27, 19:00 - 22:30",
-          "digest": "f47edd2ceec51a3c",
+          "digest": "4272b9ce8b197596",
           "message_id": "1586028560282554461",
           "title": "TwoMoons Throwback Draft"
-        },
-        "01a284eff7ef7df2bcb595f522481a15": {
-          "date": "Mi., 30.12.26, 16:00 - 22:30",
-          "digest": "8cfbc2fcc5b72452",
-          "message_id": "1585305866708459529",
-          "title": "Commander Night - STETTBACH"
         },
         "01a284eff7f07b728b3534e6327c57b6": {
           "date": "Mi., 06.01.27, 16:00 - 22:30",
           "digest": "2127805a8c493524",
           "message_id": "1587846001777975442",
           "title": "Commander Night - STETTBACH"
+        },
+        "01a2a7e92fc0764991b672a9185bc065": {
+          "date": "Fr., 08.01.27, 18:00 - 22:00",
+          "digest": "0fe80be990db7fd2",
+          "message_id": "1588581484359323780",
+          "title": "TwoMoons Commander Night - WEINFELDEN"
         }
       }
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2026-12-31T15:04:21Z",
+      "last_run": "2027-01-01T15:36:48Z",
       "seen": {
-        "019e973789d7705ab04b48643565d8e5": {
-          "date": "Mi., 30.12.26, 19:00 - 22:00",
-          "digest": "a9b4e5ae92bdfdea",
-          "message_id": "1585306054408011817",
-          "title": "One Piece Weekly TCG Constructed - Weinfelden"
-        },
         "01a27ad2f1557b3d8c018cda821c6144": {
           "date": "Di., 05.01.27, 18:45 - 22:30",
           "digest": "379120363d53a4d0",
@@ -140,14 +146,8 @@
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2026-12-31T15:03:48Z",
+      "last_run": "2027-01-01T15:36:09Z",
       "seen": {
-        "01a03441f92e7545a19aff796fe804df": {
-          "date": "Mi., 30.12.26, 19:00 - 22:00",
-          "digest": "c23d4366919c8353",
-          "message_id": "1585305929996443831",
-          "title": "Pokémon Standard Weekly"
-        },
         "01a20d64517678beb875e5af1edaa683": {
           "date": "Mi., 06.01.27, 19:00 - 22:00",
           "digest": "4c72e74d80578d2f",
@@ -170,7 +170,7 @@
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2026-12-31T15:04:34Z",
+      "last_run": "2027-01-01T15:37:09Z",
       "seen": {
         "01a27ae9964070babf8511bdc3eba8c1": {
           "date": "Di., 05.01.27, 18:30 - 22:30",
@@ -182,7 +182,7 @@
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2026-12-31T15:03:56Z",
+      "last_run": "2027-01-01T15:36:14Z",
       "seen": {
         "01a03450f0917755bb24bca54600240e": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
@@ -200,24 +200,18 @@
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2026-12-31T15:05:27Z",
+      "last_run": "2027-01-01T15:37:51Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2026-12-31T15:04:07Z",
+      "last_run": "2027-01-01T15:36:28Z",
       "seen": {
         "01a03436a2047b0d99871bbb326a0165": {
           "date": "Do., 31.12.26, 19:00 - 22:30",
           "digest": "53f13d1c9f6d1353",
           "message_id": "1585668244646133961",
           "title": "Yu-Gi-Oh! Advanced Weekly"
-        },
-        "01a05c64503770c79e1428217af0e432": {
-          "date": "Mi., 30.12.26, 18:30 - 22:30",
-          "digest": "3090313b0beb2fe2",
-          "message_id": "1585306019607609509",
-          "title": "Yu-Gi-Oh! Genesys Weekly"
         },
         "01a2790e816d7027822b7aa6070c363d": {
           "date": "Di., 05.01.27, 19:00 - 22:00",
