@@ -2,7 +2,7 @@
   "categories": {
     "cyberpunk": {
       "initialized": true,
-      "last_run": "2027-01-01T15:37:49Z",
+      "last_run": "2027-01-02T14:17:10Z",
       "seen": {
         "01a27ac0a3f07c73bbc44419ebe809a5": {
           "date": "Fr., 01.01.27, 19:00 - 22:30",
@@ -20,7 +20,7 @@
     },
     "flesh-blood": {
       "initialized": true,
-      "last_run": "2027-01-01T15:37:05Z",
+      "last_run": "2027-01-02T14:16:16Z",
       "seen": {
         "01a279a166797c4dabc26fa083797d41": {
           "date": "Sa., 02.01.27, 11:00 - 12:00",
@@ -44,18 +44,18 @@
     },
     "lorcana": {
       "initialized": true,
-      "last_run": "2027-01-01T15:36:44Z",
+      "last_run": "2027-01-02T14:16:10Z",
       "seen": {
-        "01a0ed5d113d77359a5a6f65e9a8f1fc": {
-          "date": "Do., 31.12.26, 18:30 - 22:30",
-          "digest": "d99ef4780654e9ee",
-          "message_id": "1585668282025910480",
-          "title": "Lorcana Core Weekly"
-        },
         "01a12ab7ad0677e69f5a7614ee11b7b3": {
           "date": "Sa., 02.01.27, 11:00 - 18:00",
           "digest": "9ae7def909f17460",
           "message_id": "1586382645044969473",
+          "title": "Lorcana Hyperia City Set Championship"
+        },
+        "01a12ab864f8720b93cde9e7f0b423b4": {
+          "date": "Sa., 09.01.27, 11:00 - 18:00",
+          "digest": "eafe1b99191f2480",
+          "message_id": "1588923838396108953",
           "title": "Lorcana Hyperia City Set Championship"
         },
         "01a27ac909347b90bbdf2208a7a09ffa": {
@@ -74,7 +74,7 @@
     },
     "magic": {
       "initialized": true,
-      "last_run": "2027-01-01T15:35:56Z",
+      "last_run": "2027-01-02T14:15:32Z",
       "seen": {
         "01a135f99d787cd7a66a088eba4e641a": {
           "date": "Fr., 01.01.27, 18:30 - 22:30",
@@ -84,13 +84,13 @@
         },
         "01a135f99d787cd7a66a0895f83f2cd6": {
           "date": "Fr., 08.01.27, 18:30 - 22:30",
-          "digest": "4a055f42a2644e6c",
+          "digest": "0d3108067ba7c2a1",
           "message_id": "1588581505616052345",
           "title": "MTG Star Trek Draft FNM"
         },
         "01a2605d80da7a1f99f5c6a86cfa4d46": {
           "date": "Fr., 08.01.27, 19:00 - 22:30",
-          "digest": "ec0298db17e1f5ce",
+          "digest": "4bf1ebbcf064c8d2",
           "message_id": "1588581518195032216",
           "title": "MTG Pioneer Bi-Weekly"
         },
@@ -128,7 +128,7 @@
     },
     "one-piece": {
       "initialized": true,
-      "last_run": "2027-01-01T15:36:48Z",
+      "last_run": "2027-01-02T14:16:11Z",
       "seen": {
         "01a27ad2f1557b3d8c018cda821c6144": {
           "date": "Di., 05.01.27, 18:45 - 22:30",
@@ -146,7 +146,7 @@
     },
     "pokemon": {
       "initialized": true,
-      "last_run": "2027-01-01T15:36:09Z",
+      "last_run": "2027-01-02T14:15:40Z",
       "seen": {
         "01a20d64517678beb875e5af1edaa683": {
           "date": "Mi., 06.01.27, 19:00 - 22:00",
@@ -170,7 +170,7 @@
     },
     "riftbound": {
       "initialized": true,
-      "last_run": "2027-01-01T15:37:09Z",
+      "last_run": "2027-01-02T14:16:19Z",
       "seen": {
         "01a27ae9964070babf8511bdc3eba8c1": {
           "date": "Di., 05.01.27, 18:30 - 22:30",
@@ -182,14 +182,8 @@
     },
     "star-wars-unlimited": {
       "initialized": true,
-      "last_run": "2027-01-01T15:36:14Z",
+      "last_run": "2027-01-02T14:15:46Z",
       "seen": {
-        "01a03450f0917755bb24bca54600240e": {
-          "date": "Do., 31.12.26, 19:00 - 22:30",
-          "digest": "aad19ca09dff4f62",
-          "message_id": "1585668179676627020",
-          "title": "SWU Premier Weekly"
-        },
         "01a27aea44417b59965b44d9437e1456": {
           "date": "Do., 07.01.27, 19:00 - 22:30",
           "digest": "4952060aaa2ae318",
@@ -200,19 +194,13 @@
     },
     "unterhaltung": {
       "initialized": true,
-      "last_run": "2027-01-01T15:37:51Z",
+      "last_run": "2027-01-02T14:17:11Z",
       "seen": {}
     },
     "yu-gi-oh": {
       "initialized": true,
-      "last_run": "2027-01-01T15:36:28Z",
+      "last_run": "2027-01-02T14:15:56Z",
       "seen": {
-        "01a03436a2047b0d99871bbb326a0165": {
-          "date": "Do., 31.12.26, 19:00 - 22:30",
-          "digest": "53f13d1c9f6d1353",
-          "message_id": "1585668244646133961",
-          "title": "Yu-Gi-Oh! Advanced Weekly"
-        },
         "01a2790e816d7027822b7aa6070c363d": {
           "date": "Di., 05.01.27, 19:00 - 22:00",
           "digest": "c6039daaff28a925",
